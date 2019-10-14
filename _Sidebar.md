@@ -1,0 +1,8 @@
+[Home](https://github.com/zhamri/STIA1113-Programming1/wiki)
+---
+* [Setting JAVA_HOME](https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME) 
+---
+* [Primitive Data Types](https://github.com/zhamri/STIA1113-Programming1/wiki/Primitive-Data-Types)
+* [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
+---
+* [Codiva:Online Java Compiler](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Java-Compiler)
