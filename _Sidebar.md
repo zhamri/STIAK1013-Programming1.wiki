@@ -4,6 +4,7 @@
 ---
 * [Primitive Data Types](https://github.com/zhamri/STIA1113-Programming1/wiki/Primitive-Data-Types)
 * [Operators](https://github.com/zhamri/STIA1113-Programming1/wiki/Operators)
+* [if..else Statements](https://github.com/zhamri/STIA1113-Programming1/wiki/if..else)
 * [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
 ---
 * [Codiva:Online Java Compiler](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Java-Compiler)
