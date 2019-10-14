@@ -8,4 +8,4 @@
 * [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
-* [Codiva:Online Java Compiler](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Java-Compiler)
+* [Online Java Compiler](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Java-Compiler)
