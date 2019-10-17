@@ -9,3 +9,7 @@
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
 * [Online Java Compiler](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Java-Compiler)
+
+---
+Case Study
+* [Grading System](https://github.com/zhamri/STIA1113-Programming1/wiki/Grading-System)
