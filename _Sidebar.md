@@ -5,6 +5,7 @@
 * [Primitive Data Types](https://github.com/zhamri/STIA1113-Programming1/wiki/Primitive-Data-Types)
 * [Operators](https://github.com/zhamri/STIA1113-Programming1/wiki/Operators)
 * [if..else Statements](https://github.com/zhamri/STIA1113-Programming1/wiki/if..else)
+* [Convert if..else to switch](https://github.com/zhamri/STIA1113-Programming1/wiki/if-else-to-switch)
 * [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
