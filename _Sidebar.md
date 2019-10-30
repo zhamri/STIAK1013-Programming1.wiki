@@ -9,7 +9,7 @@
 * [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
-Chapter 3:
+Topic 3:
 1. [User Input (Scanner)](https://github.com/zhamri/STIA1113-Programming1/wiki/Scanner)
 ---
 
