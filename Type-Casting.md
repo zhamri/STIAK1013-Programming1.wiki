@@ -1,4 +1,3 @@
-## Type Casting
 
 ## References:
 1. https://www.w3schools.com/java/java_type_casting.asp
