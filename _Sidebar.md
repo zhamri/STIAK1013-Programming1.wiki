@@ -10,6 +10,7 @@
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
 Topic 3:
+* [Type Casting](https://github.com/zhamri/STIA1113-Programming1/wiki/Type-Casting)
 * [Math Class](https://github.com/zhamri/STIA1113-Programming1/wiki/Math)
 * [User Input (Scanner)](https://github.com/zhamri/STIA1113-Programming1/wiki/Scanner)
 ---
