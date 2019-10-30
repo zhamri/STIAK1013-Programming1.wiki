@@ -10,7 +10,8 @@
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
 Topic 3:
-1. [User Input (Scanner)](https://github.com/zhamri/STIA1113-Programming1/wiki/Scanner)
+* [Math Class](https://github.com/zhamri/STIA1113-Programming1/wiki/Math)
+* [User Input (Scanner)](https://github.com/zhamri/STIA1113-Programming1/wiki/Scanner)
 ---
 
 * [Online Java Tutorial](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Tutorial)
