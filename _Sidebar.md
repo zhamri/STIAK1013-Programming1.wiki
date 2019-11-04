@@ -2,6 +2,7 @@
 ---
 * [Setting JAVA_HOME](https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME) 
 ---
+* [Pseudocode](https://github.com/zhamri/STIA1113-Programming1/wiki/Pseudocode)
 * [Primitive Data Types](https://github.com/zhamri/STIA1113-Programming1/wiki/Primitive-Data-Types)
 * [Operators](https://github.com/zhamri/STIA1113-Programming1/wiki/Operators)
 * [if..else Statements](https://github.com/zhamri/STIA1113-Programming1/wiki/if..else)
