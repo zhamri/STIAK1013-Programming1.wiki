@@ -5,16 +5,18 @@
 * [Pseudocode](https://github.com/zhamri/STIA1113-Programming1/wiki/Pseudocode)
 * [Primitive Data Types](https://github.com/zhamri/STIA1113-Programming1/wiki/Primitive-Data-Types)
 * [Operators](https://github.com/zhamri/STIA1113-Programming1/wiki/Operators)
-* [if..else Statements](https://github.com/zhamri/STIA1113-Programming1/wiki/if..else)
-* [switch Statement](https://github.com/zhamri/STIA1113-Programming1/wiki/switch)
-* [Convert if..else to switch](https://github.com/zhamri/STIA1113-Programming1/wiki/if-else-to-switch)
 * [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
 * [Method](https://github.com/zhamri/STIA1113-Programming1/wiki/Method)
 ---
-Topic 3:
+Topic 3: Numerical Computation & Expression
 * [Type Casting](https://github.com/zhamri/STIA1113-Programming1/wiki/Type-Casting)
 * [Math Class](https://github.com/zhamri/STIA1113-Programming1/wiki/Math)
 * [User Input (Scanner)](https://github.com/zhamri/STIA1113-Programming1/wiki/Scanner)
+---
+Topic 4: Selection Control Structures
+* [if..else Statements](https://github.com/zhamri/STIA1113-Programming1/wiki/if..else)
+* [switch Statement](https://github.com/zhamri/STIA1113-Programming1/wiki/switch)
+* [Convert if..else to switch](https://github.com/zhamri/STIA1113-Programming1/wiki/if-else-to-switch)
 ---
 
 * [Online Java Tutorial](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Tutorial)
