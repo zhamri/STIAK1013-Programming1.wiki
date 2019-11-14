@@ -2,7 +2,6 @@
 
 Data types supported by `switch` statements
 
-1. int and Integer
 1. byte and Byte
 1. short and Short
 1. char and Character 
@@ -11,6 +10,7 @@ Data types supported by `switch` statements
 1. enum values
 
 ## References:
+1. https://docs.oracle.com/javase/tutorial/java/nutsandbolts/switch.html
 1. https://www.w3schools.com/java/java_switch.asp
 1. https://www.javatpoint.com/java-switch
 1. http://tutorials.jenkov.com/java/switch.html
@@ -25,15 +25,15 @@ Data types supported by `switch` statements
 What is the result of the following code snippet?
 
 ```java
-3: final char a = 'A', d = 'D';
-4: char grade = 'B';
-5: switch(grade) {
-6: case a:
-7: case 'B': System.out.print("great");
-8: case 'C': System.out.print("good"); break;
-9: case d:
-10: case 'F': System.out.print("not good");
-11: }
+final char a = 'A', d = 'D';  // line 3
+char grade = 'B';
+switch(grade) {
+case a:                       // line 6
+case 'B': System.out.print("great");
+case 'C': System.out.print("good"); break;
+case d:                       // line 9
+case 'F': System.out.print("not good");
+}
 ```
 A. great  
 B. greatgood  
