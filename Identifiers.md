@@ -8,3 +8,10 @@ name of a class, variable, constant or method
 * Spaces are not permitted inside identifiers 
 * Cannot use reserved words 
 * Case sensitive
+
+## Tips
+1. variable names start with a lowercase letter 
+1. class names start with an uppercase letter 
+1. constant names are in uppercase letters 
+1. use camel case or underscore (_) for long identifiers
+
