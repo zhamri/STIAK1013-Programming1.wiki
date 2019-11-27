@@ -1,3 +1,18 @@
+## Topic:
+* Method Definition and Method Call
+* Local Variables & Global Variables
+* Method Execution Flow
+* Passing Arguments to Methods
+* Method that returns Value
+* Method Overloading
+
+## Benefits
+* Simpler code
+* Code reuse
+* Easier code management & testing
+* Easier facilitation of teamwork
+
+
 ## References:
 
 * https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html
