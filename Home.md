@@ -1,7 +1,10 @@
 ## Welcome to the STIA1113-Programming1
 
-### Download OpenJDK 14
-https://jdk.java.net/14/
+### Download OpenJDK 15
+https://jdk.java.net/15/
+
+### Download IntelliJ Idea
+https://www.jetbrains.com/idea/download/
 
 ### Where is Java in macOS?
 ```
