@@ -3,6 +3,7 @@
 * [Setting JAVA_HOME](https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME) 
 ---
 * [Pseudocode](https://github.com/zhamri/STIA1113-Programming1/wiki/Pseudocode)
+* [Java Keywords](https://github.com/zhamri/STIA1113-Programming1/wiki/Java-Keywords)
 * [Primitive Data Types](https://github.com/zhamri/STIA1113-Programming1/wiki/Primitive-Data-Types)
 * [Operators](https://github.com/zhamri/STIA1113-Programming1/wiki/Operators)
 * [Formatting Output](https://github.com/zhamri/STIA1113-Programming1/wiki/Formatting-Output)
