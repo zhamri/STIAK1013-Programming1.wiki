@@ -4,6 +4,9 @@ https://jdk.java.net/15/
 ## Download IntelliJ Idea
 https://www.jetbrains.com/idea/download/
 
+## Setting JAVA_HOME
+https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME
+
 ## Notes:
 
 #### Where is Java in macOS?
