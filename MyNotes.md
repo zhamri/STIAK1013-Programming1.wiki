@@ -13,7 +13,8 @@
 1. [STIA1113: Java if else (in Malay)](https://youtu.be/-YycKOkqi2c)
 1. [STIA1113: Convert if..else to switch statement in Java Program (in Malay)](https://youtu.be/15_MThcJF_g)
 1. [STIA1113: Java Math Class (in Malay)](https://youtu.be/m4ndvS9FPn4)
-1. [Java | Creating simple methods (functions)](https://youtu.be/BzhIeAx6-j8)
+1. [Java | Creating simple static methods (functions)](https://youtu.be/BzhIeAx6-j8)
+1. [Java | static vs local variable](https://youtu.be/11o8vpvP5NU)
 
 ## Playlist
 1. [STIA1113-Programming1](https://www.youtube.com/playlist?list=PLUAPloemj66MQzqLyqaC5Tiiy7Oh2b9Wn)
