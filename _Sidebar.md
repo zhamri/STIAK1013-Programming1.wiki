@@ -1,6 +1,6 @@
 [Home](https://github.com/zhamri/STIA1113-Programming1/wiki)
 ---
-* [Setting JAVA_HOME](https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME) 
+* [List of related videos](https://github.com/zhamri/STIA1113-Programming1/wiki/MyNotes) 
 ---
 * [Flowchart](https://github.com/zhamri/STIA1113-Programming1/wiki/Flowchart)
 * [Pseudocode](https://github.com/zhamri/STIA1113-Programming1/wiki/Pseudocode)
