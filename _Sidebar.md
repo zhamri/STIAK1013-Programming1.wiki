@@ -29,4 +29,4 @@ Case Study
 * [Grading System](https://github.com/zhamri/STIA1113-Programming1/wiki/Grading-System)
 
 ---
-[Quizzes](https://github.com/zhamri/STIA1113-Programming1/wiki/Quizzes)
+* [Quizzes](https://github.com/zhamri/STIA1113-Programming1/wiki/Quizzes)
