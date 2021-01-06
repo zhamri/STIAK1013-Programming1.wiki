@@ -21,6 +21,17 @@
 1. https://youtu.be/Rg-fO7rDsds
 1. https://youtu.be/rSz7549WSjY
 
+### Example (Pseudocode 1.1 Calculate Area of Triangle)
+
+```
+Output: areaOfTriangle   
+Input: width, height  
+1: procedure calculate_AreaOfTriangle (width, height)  
+2:     areaOfTriangle = (width x height)/2  
+3:     return areaOfTriangle   
+4: end procedure
+```
+
 ### References:
 1. https://www.slideshare.net/DamianGordon1/pseudocode-10373156
 1. https://en.wikipedia.org/wiki/Pseudocode
