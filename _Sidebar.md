@@ -1,6 +1,7 @@
 [Home](https://github.com/zhamri/STIA1113-Programming1/wiki)
 ---
 * [List of related videos](https://github.com/zhamri/STIA1113-Programming1/wiki/MyNotes) 
+* [Command Line](https://github.com/zhamri/STIA1113-Programming1/wiki/Command-Line)
 ---
 * [Flowchart](https://github.com/zhamri/STIA1113-Programming1/wiki/Flowchart)
 * [Pseudocode](https://github.com/zhamri/STIA1113-Programming1/wiki/Pseudocode)
