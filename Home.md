@@ -13,3 +13,15 @@ https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME
 ```
 /Library/Java/JavaVirtualMachines/jdk-14.0.2.jdk/Contents/Home/bin
 ```
+
+```
+% ls /Library/Java/JavaVirtualMachines 
+adoptopenjdk-8.jdk	jdk-11.0.8.jdk
+adoptopenjdk-8.jre	jdk-14.0.2.jdk
+
+% /usr/libexec/java_home 
+/Library/Java/JavaVirtualMachines/jdk-14.0.2.jdk/Contents/Home
+
+% ls /usr/local/Cellar/openjdk@11  
+ls: /usr/local/Cellar/openjdk@11: No such file or directory
+```
