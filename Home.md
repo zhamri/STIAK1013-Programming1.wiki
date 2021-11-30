@@ -7,6 +7,9 @@ https://www.jetbrains.com/idea/download/
 ## Setting JAVA_HOME
 https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME
 
+## How to install Java on Mac-OSX
+https://mkyong.com/java/how-to-install-java-on-mac-osx/
+
 ## Notes:
 
 #### Where is Java in macOS?
