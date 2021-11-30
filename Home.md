@@ -7,15 +7,6 @@ https://www.jetbrains.com/idea/download/
 ## Setting JAVA_HOME
 https://github.com/zhamri/STIA1113-Programming1/wiki/JAVA_HOME
 
-## How to install Java on Mac-OSX
-https://mkyong.com/java/how-to-install-java-on-mac-osx/
-```
-% brew install openjdk@8
-% sudo ln -sfn /usr/local/opt/openjdk@8/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-8.jdk
-% ls -lsah /Library/Java/JavaVirtualMachines/
-% echo 'export PATH="/usr/local/opt/openjdk@8/bin:$PATH"' >> ~/.zshrc
-% source ~/.zshrc
-```
 
 ## Notes:
 
