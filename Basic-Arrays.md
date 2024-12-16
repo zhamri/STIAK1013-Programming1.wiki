@@ -6,7 +6,7 @@ An array is a fixed-size, ordered collection of elements of the same type.
 ### Example
 | Value 1 | Value 2 | Value 3 | Value 4 | Value 5 | |
 |:-------:|:-------:|:-------:|:-------:|:-------:|-|
-| 10      | 20      | 30      | 40      | 50      | elements|
+| 10      | 20      | 70      | 40      | 50      | elements|
 | 0       | 1       | 2       | 3       | 4       | index|
 
 
@@ -19,7 +19,7 @@ int numbers[];   // Also valid
 ### Initialization
 ```
 numbers = new int[5];  // Creates an array of size 5 with default values
-int[] values = {1, 2, 3, 4, 5};  // Declares and initializes
+int[] values = {10, 20, 70, 40, 50};  // Declares and initializes
 ```
 
 ### Declaration and Initialization
