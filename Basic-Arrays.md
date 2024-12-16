@@ -3,6 +3,13 @@
 ### Definition 
 An array is a fixed-size, ordered collection of elements of the same type.
 
+### Example
+| Value 1 | Value 2 | Value 3 | Value 4 | Value 5 | |
+|:-------:|:-------:|:-------:|:-------:|:-------:|-|
+| 10      | 20      | 30      | 40      | 50      | elements|
+| 0       | 1       | 2       | 3       | 4       | index|
+
+
 ### Declaration
 ```
 int[] numbers;   // Preferred
