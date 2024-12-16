@@ -22,6 +22,9 @@ Topic 4: Selection Control Structures
 * [switch Statement](https://github.com/zhamri/STIA1113-Programming1/wiki/switch)
 * [Convert if..else to switch](https://github.com/zhamri/STIA1113-Programming1/wiki/if-else-to-switch)
 ---
+Topic 7: Arrays
+* [Basic Arrays](https://github.com/zhamri/STIAK1013-Programming1/wiki/Basic-Arrays)
+---
 
 * [Online Java Tutorial](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Tutorial)
 * [Online Java Compiler](https://github.com/zhamri/STIA1113-Programming1/wiki/Online-Java-Compiler)
