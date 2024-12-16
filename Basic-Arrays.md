@@ -64,5 +64,31 @@ for (int num : numbers) {
 }
 ```
 
+## Array Length
+Use the `length` property to get the size of the array:
+```
+System.out.println("Size: " + numbers.length);
+```
 
+## Arrays with Reference Types
+```
+String[] words = new String[3];
+words[0] = "Hello";
+```
 
+## Limitations
+1. Fixed Size: Use ArrayList or other collections for dynamic sizing.
+2. Performance: Access is fast, but resizing and insertion at arbitrary positions are not supported.
+
+## Utility Class: `java.util.Arrays`
+```
+import java.util.Arrays;
+
+int[] arr = {5, 2, 8, 1};
+Arrays.sort(arr);  // Sorts the array
+System.out.println(Arrays.toString(arr));  // Prints the array
+```
+
+## Common Mistakes
+1. __Index Out of Bounds__: Trying to access numbers[5] in an array of size 5.
+2. __Null Pointer Exception__: Accessing an uninitialized object array element.
