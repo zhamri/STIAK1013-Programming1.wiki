@@ -33,3 +33,36 @@ char → '\u0000' (null character)
 boolean → false
 Objects → null
 ```
+
+## Common Operations
+
+#### Assigning Values:
+```
+numbers[0] = 10;
+```
+
+#### Accessing Values:
+```
+int first = numbers[0];
+int second = numbers[1];
+int third = numbers[2];
+```
+
+#### Iterating Through an Array:
+
+1. Using a __for loop__:
+```
+for (int i = 0; i < numbers.length; i++) {
+    System.out.println(numbers[i]);
+}
+```
+
+2. Using an __enhanced for loop__:
+```
+for (int num : numbers) {
+    System.out.println(num);
+}
+```
+
+
+
