@@ -4,18 +4,18 @@
 3. Image Processing: Represent pixel values of an image.
 
 ### Declaration
-```
+```java
 int[][] zhamriArray;
 ```
 
 ### Initialization
 With size:
-```
+```java
 zhamriArray = new int[3][4]; // 3 rows and 4 columns
 ```
 
 With values:
-```
+```java
 int[][] zhamriArray = {
     {1, 2, 3},
     {4, 5, 6},
@@ -24,12 +24,12 @@ int[][] zhamriArray = {
 ```
 
 ### Accessing an element
-```
+```java
 int value = zhamriArray[1][2]; // Gets the element in 2nd row and 3rd column
 ```
 
 ### Modify an element
-```
+```java
 zhamriArray[0][0] = 10; // Sets the element in the 1st row and 1st column to 10
 
 ```
@@ -40,7 +40,7 @@ zhamriArray[0][0] = 10; // Sets the element in the 1st row and 1st column to 10
 
 
 ### Iterating using Nested Loops
-```
+```java
 for (int i = 0; i < zhamriArray.length; i++) { // Rows
     for (int j = 0; j < zhamriArray[i].length; j++) { // Columns
         System.out.print(zhamriArray[i][j] + " ");
@@ -50,7 +50,7 @@ for (int i = 0; i < zhamriArray.length; i++) { // Rows
 ```
 
 ### Iterating using Enhanced For Loop
-```
+```java
 for (int[] row : zhamriArray) {
     for (int val : row) {
         System.out.print(val + " ");
@@ -60,7 +60,7 @@ for (int[] row : zhamriArray) {
 ```
 
 ### Example Code
-```
+```java
 public class TwoDArrayExample {
     public static void main(String[] args) {
         int[][] zhamriArray = {
@@ -87,4 +87,9 @@ public class TwoDArrayExample {
 ```
 
 ### Multidimensional Arrays
-Java supports arrays with more than two dimensions, e.g., 3D arrays (int[][][]), but they are rarely used due to increased complexity.
+Java supports arrays with more than two dimensions, e.g., 3D arrays, but they are rarely used due to increased complexity.
+
+Example
+```java
+int[][][] zhamriArray;
+```
