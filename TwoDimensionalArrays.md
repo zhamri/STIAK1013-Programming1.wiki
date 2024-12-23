@@ -68,7 +68,7 @@ for (int[] row : zhamriArray) {
 }
 ```
 
-### Example Code
+### Example Code-1
 ```java
 public class TwoDArrayExample {
     public static void main(String[] args) {
@@ -88,11 +88,53 @@ public class TwoDArrayExample {
     }
 }
 ```
-
+Output
 ```
 1 2 3
 4 5 6
 7 8 9
+```
+
+### Example Code-2
+```java
+public class Test2D {
+
+    private static int[][] zhamriArray;
+
+    public static void main(String[] args) {
+        myInput();
+        zhamriArray[2][1] = arrayAddition(zhamriArray[1][2], zhamriArray[2][2]);
+        myOutput();
+    }
+
+    public static void myInput() {
+        zhamriArray = new int[][]{
+                {1, 2, 3, 100},
+                {4, 5, 6, 100},
+                {7, 8, 9, 100}
+        };
+    }
+
+    public static int arrayAddition(int a, int b) {  // a = 6, b = 9
+        int result = a + b;
+        return result;
+    }
+
+    public static void myOutput() {
+        for (int i = 0; i < zhamriArray.length; i++) {
+            for (int j = 0; j < zhamriArray[i].length; j++) {
+                System.out.print(zhamriArray[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+```
+Output
+```
+1 2 3 100 
+4 5 6 100 
+7 15 9 100 
 ```
 
 ### Multidimensional Arrays
