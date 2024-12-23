@@ -24,6 +24,7 @@ Topic 4: Selection Control Structures
 ---
 Topic 7: Arrays
 * [Basic Arrays](https://github.com/zhamri/STIAK1013-Programming1/wiki/Basic-Arrays)
+* [Two Dimensional Arrays](https://github.com/zhamri/STIAK1013-Programming1/wiki/TwoDimensional%E2%80%90Arrays)
 ---
 
 * [Online Java Tutorial](https://github.com/zhamri/STIAK1013-Programming1/wiki/Online-Tutorial)
