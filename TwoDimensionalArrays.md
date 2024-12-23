@@ -23,6 +23,15 @@ int[][] zhamriArray = {
 };
 ```
 
+OR
+```java
+int[][] zhamriArray = new int[][]{
+        {1, 2, 3},
+        {4, 5, 6},
+        {7, 8, 9}
+};
+```
+
 ### Accessing an element
 ```java
 int value = zhamriArray[1][2]; // Gets the element in 2nd row and 3rd column
