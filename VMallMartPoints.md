@@ -1,6 +1,20 @@
+## Question
 
+Assume that VMall Mart needs to determine the points their customers earn when buying goods from the mart. The point will be given based on the total price the customer spends, as follows:
 
-Example Code
+| Total Price (RM) | Points |
+|-------------------|--------|
+| 20 – 30          | 10     |
+| 31 – 40          | 20     |
+| 41 – 50          | 30     |
+| More than 51     | 40     |
+
+1. WRITE `if..else` statement for the above conditions.
+2. Assume a customer spends RM25, how much points he/she earns?
+3. Assume a customer spends RM40, how much points he/she earns?
+4. Assume a customer spends RM60, how much points she/he earns?
+
+## Example Code
 ```java
 public class VMallMartPoints {
     public static void main(String[] args) {
